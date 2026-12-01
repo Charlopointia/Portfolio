@@ -17,8 +17,7 @@ export default function Carousel() {
 
   return (
     <div className="marquee">
-      <div className="marquee__header"></div>
-        <div className="marquee__inner">
+      <div className="marquee__inner">
         <div className="marquee__group">
           {logos.map((logo) => (
             <img key={`a-${logo.alt}`} src={logo.src} alt={logo.alt} />

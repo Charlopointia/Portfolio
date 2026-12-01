@@ -6,31 +6,16 @@ body {
   margin: 0;
 }
 
-.page {
-  min-height: 100vh;
-}
-
-/* Navbar simple, fixée en haut */
-.nav {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  display: flex;
-  gap: 16px;
-  padding: 16px 24px;
-  z-index: 1000;
-  backdrop-filter: blur(12px);
-}
-
 main {
   padding-top: 0;
+  scroll-snap-type: y mandatory;
 }
 
 .section {
   --section-pad-top: 64px; /* utilisé par la section About pour centrer son titre */
   min-height: 100vh;
   padding: var(--section-pad-top) 24px;
+  scroll-snap-align: start;
 }
 
 #accueil.section {
@@ -62,14 +47,6 @@ main {
   padding: 42px 24px 0;
 }
 
-main {
-  scroll-snap-type: y mandatory;
-}
-
-.section {
-  scroll-snap-align: start;
-}
-
 :root {
   --bg: #050b14;
   --text: rgba(255, 255, 255, 0.92);
@@ -97,13 +74,13 @@ body {
               radial-gradient(900px 600px at 50% 90%, rgba(0, 180, 255, 0.10), transparent 60%),
               var(--bg);
   color: var(--text);
-  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 .hero {
   position: relative;
   display: flex;
-  grid-template-columns: 1.2fr 0.8fr;
   gap: 24px;
   justify-content: center;
   align-items: flex-start;
@@ -156,11 +133,6 @@ body {
   color: rgba(226, 236, 255, 0.78);
   font-size: clamp(17px, 2vw, 22px);
   line-height: 1.55;
-}
-
-body {
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo,
-    Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 /* 5 boutons de même largeur sur une ligne */
@@ -275,13 +247,6 @@ body {
   margin: 0 auto;
 }
 
-.aboutKicker {
-  font-size: 13px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.6);
-}
-
 .aboutTitle {
   margin: 14px 0 0 0;
   font-size: 1.5em;
@@ -295,22 +260,6 @@ body {
   font-size: 17px;
   line-height: 1.7;
   color: rgba(255, 255, 255, 0.82);
-}
-
-.aboutTags {
-  margin-top: 26px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.tag {
-  padding: 8px 12px;
-  border-radius: 999px;
-  font-size: 13px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  background: rgba(255, 255, 255, 0.04);
-  color: rgba(255, 255, 255, 0.75);
 }
 
 /*
@@ -335,11 +284,6 @@ body {
   .heroControls .menuCard,
   .heroControls .menuCard:nth-child(n + 4) {
     grid-column: auto;
-  }
-
-  .nav {
-    gap: 10px;
-    padding: 12px 16px;
   }
 
   main {
@@ -384,9 +328,5 @@ body {
 
   .hero {
     gap: 20px;
-  }
-
-  .heroMenu {
-    gap: 24px;
   }
 }

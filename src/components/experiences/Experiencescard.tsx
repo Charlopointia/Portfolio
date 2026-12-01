@@ -4,7 +4,7 @@ import "./style/Experiencescard.css";
 
 import apiImage from "../../assets/projet/asset6.webp";
 import ctfImage from "../../assets/projet/asset1.webp";
-import riddingImage from "../../assets/projet/asset4.webp";
+import ridingImage from "../../assets/projet/asset4.webp";
 import auditImage from "../../assets/projet/DemoHacky.gif";
 import aliceImage from "../../assets/projet/CLI.gif";
 
@@ -19,22 +19,22 @@ const projects = [
   {
     title: "CTF Hack & Juice shop",
     category: "Cybersécurité",
-    description: "Compétition CTF intercampus sur la platefome Hack & Juice shop, avec des défis de reverse engineering, exploitation de vulnérabilités et cryptographie.",
+    description: "Compétition CTF intercampus sur la plateforme Hack & Juice shop, avec des défis de reverse engineering, exploitation de vulnérabilités et cryptographie.",
     image: ctfImage,
     tools: ["Burp Suite", "OWASP Juice Shop", "Linux", "Cryptographie"],
   },
   {
     title: "Alice in Wonderland Project",
     category: "IA / CLI",
-    description: "Création d'une interface en ligne de commande utilisant un modèle de vectorisation de texte dans le but d'effectuer des recherches sémantiques dans la bibliothèque open source Gutemberg project.",
+    description: "Création d'une interface en ligne de commande utilisant un modèle de vectorisation de texte dans le but d'effectuer des recherches sémantiques dans la bibliothèque open source Gutenberg project.",
     image: aliceImage,
-    tools: ["Python", "CLI", "all-MiniLM-L6-v2", "Gutemberg project"],
+    tools: ["Python", "CLI", "all-MiniLM-L6-v2", "Gutenberg project"],
   },
   {
     title: "Riding Session",
     category: "Fullstack",
     description: "MVP d'un réseau social dédié à l'organisation de sessions de sports extrêmes.",
-    image: riddingImage,
+    image: ridingImage,
     tools: ["React", "API météo", "Leaflet", "Chat temps réel"],
   },
    {

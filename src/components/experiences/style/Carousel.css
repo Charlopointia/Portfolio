@@ -1,7 +1,16 @@
+/*
+ * --marquee-height : hauteur des logos.
+ * La durée est proportionnelle à la hauteur (20s pour 170px, 27s pour 230px) :
+ * la vitesse de défilement reste la même.
+ */
 .marquee {
-  overflow: hidden;
-  /* hide the scrolling overflow */
+  --marquee-height: 230px;
+  --marquee-duration: 27s;
   width: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-start;
+  /* Fondu des logos sur les bords */
   -webkit-mask-image: linear-gradient(
     to right,
     transparent 0%,
@@ -17,22 +26,6 @@
     transparent 100%
   );
 }
-.marquee {
-  width: 100%;
-  overflow: hidden;
-  display: flex;
-  justify-content: flex-start;
-}
-
-/*
- * --marquee-height : hauteur des logos.
- * La durée est proportionnelle à la hauteur (20s pour 170px, 27s pour 230px) :
- * la vitesse de défilement reste la même.
- */
-.marquee {
-  --marquee-height: 230px;
-  --marquee-duration: 27s;
-}
 
 .marquee__inner {
   display: flex;
@@ -46,16 +39,6 @@
   width: auto;
   border-radius: 12px;
   object-fit: contain;
-}
-
-.marquee__group span {
-  margin: 0 1.5rem;
-  white-space: nowrap;
-  background: #000000;
-  color: white;
-  padding: 4px 16px 4px 12px;
-  border-radius: 6px;
-  font-size: 1.2rem;
 }
 
 /* Mobile : taille d'origine, sinon un seul logo tient à l'écran */

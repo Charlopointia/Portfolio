@@ -3,7 +3,7 @@ import CodeBackground from "../Animation/CodeBackground";
 
 export default function Accueil() {
   const cvUrl = `${import.meta.env.BASE_URL}cv-charly-brachet.pdf`;
-  // Centre de gravité du tourbillon
+  // La grille de texte du fond animé est centrée sur cette card
   const cardRef = useRef<HTMLDivElement>(null);
 
   return (
